@@ -1,4 +1,4 @@
-# Centralized Multi-Asset Personal Financial Advisor
+# Centralised Multi-Asset Personal Financial Advisor
 
 ## Overview
 A university final year project (FYP) designed to aggregate liquid assets (stocks via Yahoo Finance API) and illiquid physical assets (gold, real estate, valuables) into a single net-worth dashboard, enhanced by an AI advisory layer.
